@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>desafio tabelas completas</title>
+    <style>
+        body{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        table{
+            border-collapse: collapse;
+            width: 600px;
+        }
+        thead , tbody >tr th{
+            text-align: center;
+            background-color: #f6f6cb9f;
+        }
+        th, td{
+            border: 1px solid black;
+            padding: 5px;
+            
+        }
+    </style>
+</head>
+<body>
+    <h1>Desafio tabela completa "é rapido"</h1>
+    <table>
+        <thead>
+            <tr>
+                <th scope="col">grupo</th>
+                <th scope="col">Nome</th>
+                <th scope="colgroup" colspan="3">Filmes</th>
+            </tr>
+        </thead>
+        <tbody>
+                <tr>
+                    <th scope="rowgroup" rowspan="4">Mulheres</th>  
+                </tr>
+                <tr>
+                       <td>Ana Maria Santos</td>
+                       <td>Alien</td>
+                       <td>Rambo</td>
+                       <td>Vingadores</td>
+                </tr>
+                <tr>
+                        <td>Baatriz Souza</td>
+                        <td>Hulck</td>
+                        <td>Inception</td>
+                        <td>Batman</td>
+                </tr>
+                <tr>
+                    <td>Cláudia Melo</td>
+                    <td>Oblivion</td>
+                    <td>Matrix</td>
+                    <td>Big Hero</td>
+                </tr>
+                <tr>
+                    <th scope="rowgroup" rowspan="4">Homens</th>
+                </tr>
+                <tr>
+                    <td>Bruno Mendonça</td>
+                    <td>Intocaveis</td>
+                    <td>Amnésia</td>
+                    <td>Gladiadores</td>
+                </tr>
+                <tr>
+                    <td>Daniel Lourenço</td>
+                    <td>Wall-E</td>
+                    <td>OldBoy</td>
+                    <td>Dangal</td>
+                </tr>
+                <tr>
+                    <td>Fabiamo Mota</td>
+                    <td>Star-Wars 5</td>
+                    <td>Taxi Driver</td>
+                    <td>Toy Story</td>
+                </tr>
+        </tbody>
+    </table>
+</body>
+</html>

@@ -8,10 +8,20 @@
 main{
    margin-left: 50px; 
    margin-top: 70px;
+   max-width: 400px;
     
+}
+main > p{
+    text-align: justify;
+    margin-top: 20px;
+    text-indent: 15px;
+}
+main > img{
+width: 100%;
 }
 table{
     border-collapse: collapse;
+    position: relative;
 }
 caption{
      background-color:  black;
@@ -19,14 +29,25 @@ caption{
     border: 1px solid #000000;
     border-collapse: collapse;
     font-size: 19px;
+   
+    
+  
+  
 }
 thead{
-    background-color: #f5f4bfde;
+    background-color: #f5f4bf;
     
 }
 th , td{
     border: 0.5px solid black;
     padding: 10px;
+    width: 110px;
+}
+thead > tr >th{
+    position:sticky;
+     background-color: #f5f4bff0;
+    top: -1px;
+
 }
 td#nu{
     text-align: center;

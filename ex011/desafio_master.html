@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>desafio das tabela esse é pesado</title>
+    <style>
+        body{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        table{
+            border-collapse: collapse;
+            width: 600px;
+        }
+        thead > tr{
+            background-color: #e0dede;
+        }
+        .pinta{
+            background-color:#e0dede ;
+        }
+        td , th{
+            border:  1px solid black;
+            padding: 5px;
+        }
+        td{
+            text-align: center;
+        }
+        th{
+       
+        }
+       .no{
+            text-align: left;
+            font-weight: bold;
+        
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Desafio master de tabelas</h1>
+    
+    <table>
+        
+        <thead>
+            <tr>
+                <th scope="col" rowspan="2">Ariais</th>
+                <th scope="col" rowspan="2">Disciplinas</th>
+                <th scope="colgroup" colspan="2">Notas</th>
+                <th scope="col" rowspan="2">Médias</th>
+            </tr>
+            <tr>
+                <th scope="col">Nota 1</th>
+                <th scope="col">Nota 2</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope="rowgroup" rowspan="4">Exatas</th>
+                <td class="no">Matemática</td>
+                <td>0.0</td>
+                <td>o.0</td>
+                <td>0.0</td>
+            </tr>
+            <tr>
+                <td class="no">Fisica</td>
+                <td>0.0</td>
+                <td>0.0</td>
+                <td>0.0</td>
+            </tr>
+            <tr>
+                <td class="no">Química</td>
+                <td>0.0</td>
+                <td>0.0</td>
+                <td>0.0</td>
+            </tr>
+            <tr>
+                <td class="no">Biologia</td>
+                <td>0.0</td>
+                <td>0.0</td>
+                <td>0.0</td>
+            </tr>
+
+            <tr class="pinta">
+                <th class="no" scope="row" colspan="4">Media de Exatas</th>
+                <td>0.0</td>
+            </tr>
+
+            <tr>
+                <th scope="rowgroup" rowspan="2">Humanas</th>
+                <td class="no">Hístoria</td>
+                <td>0.0</td>
+                <td>0.0</td>
+                <td>0.0</td>
+            </tr>
+            <tr>
+                <td class="no">Geografia</td>
+                <td>0.0</td>
+                <td>0.0</td>
+                <td>0.0</td>
+            </tr>
+            <tr class="pinta">
+                <th class="no" scope="row" colspan="4">média das Humanas</th>
+                <td>0.0</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
