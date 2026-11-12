@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responcividade em tabelas</title>
+    <style>
+        body{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        table{
+               position: relative;
+            border-collapse: collapse;
+            width: 600px;
+            margin: auto;
+         
+           
+        }
+        div#tabela > table>  thead > tr > th{
+            position: sticky;
+               background-color: black;
+            top: -1px;
+         
+            color: #FFFF;
+        }
+        div#tabela{
+             position: relative;
+             max-width: 750px;
+             min-width: 100px;
+        }
+        th , td{
+            border: 1px solid black;
+            padding: 9px;
+            text-align: center;
+        }
+        div{
+            overflow-x: auto;
+        }
+        div.conteudo{
+            max-width: 750px;
+            min-width: 100px;
+            text-align: justify;
+        }
+
+        div#tabela , div.conteudo{
+
+            box-shadow: 5px 5px 1px #dddcdc  ;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    
+   
+
+    <div class="conteudo">
+         <h1>Responsividadde em tabelas</h1>
+
+         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate fugit alias natus quasi assumenda possimus earum nam, accusamus delectus saepe in nesciunt aperiam aut quae officiis at! Eius, quam repellat?</p>
+
+         <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Repellat voluptas fugiat a consequuntur error quo, modi doloremque minus, aut vel magnam quis pariatur dolorum. Dicta minus cumque alias necessitatibus quos.</p>
+
+         <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nesciunt, adipisci possimus, dolore dicta sunt cum eligendi amet recusandae et sed totam quisquam id explicabo. Maxime vel adipisci temporibus harum similique!</p>
+    </div>
+
+    <div id="tabela">
+        <table>
+            <thead>
+                    <tr>
+                        <th>PRODUTO</th>
+                        <th>JAN</th>
+                        <th>FEV</th>
+                        <th>MARC</th>
+                        <th>ABRI</th>
+                        <th>MAIO</th>
+                        <th>JUN</th>
+                        <th>JUL</th>
+                        <th>AGO</th>
+                        <th>SET</th>
+                        <th>OUT</th>
+                        <th>NOV</th>
+                        <th>DEZ</th>
+                    </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Manga</td>
+                    <td>100</td>
+                    <td>29</td>
+                    <td>399</td>
+                    <td>200</td>
+                    <td>202</td>
+                    <td>402</td>
+                    <td>100</td>
+                    <td>700</td>
+                    <td>200</td>
+                    <td>345</td>
+                    <td>12</td>
+                    <td>800</td>
+        
+                </tr>
+                 <tr>
+                    <td>Magoga</td>
+                    <td>100</td>
+                    <td>29</td>
+                    <td>399</td>
+                    <td>200</td>
+                    <td>202</td>
+                    <td>402</td>
+                    <td>100</td>
+                    <td>700</td>
+                    <td>200</td>
+                    <td>345</td>
+                    <td>12</td>
+                    <td>800</td>
+        
+                </tr>
+                 <tr>
+                    <td>Tomate</td>
+                    <td>100</td>
+                    <td>29</td>
+                    <td>399</td>
+                    <td>200</td>
+                    <td>202</td>
+                    <td>402</td>
+                    <td>100</td>
+                    <td>700</td>
+                    <td>200</td>
+                    <td>345</td>
+                    <td>12</td>
+                    <td>800</td>
+        
+                </tr>
+                 <tr>
+                    <td>Melancia</td>
+                    <td>100</td>
+                    <td>29</td>
+                    <td>399</td>
+                    <td>200</td>
+                    <td>202</td>
+                    <td>402</td>
+                    <td>100</td>
+                    <td>700</td>
+                    <td>200</td>
+                    <td>345</td>
+                    <td>12</td>
+                    <td>800</td>
+        
+                </tr>
+                 <tr>
+                    <td>Morango</td>
+                    <td>100</td>
+                    <td>29</td>
+                    <td>399</td>
+                    <td>200</td>
+                    <td>202</td>
+                    <td>402</td>
+                    <td>100</td>
+                    <td>700</td>
+                    <td>200</td>
+                    <td>345</td>
+                    <td>12</td>
+                    <td>800</td>
+        
+                </tr>
+                 <tr>
+                    <td>Tonjarina</td>
+                    <td>100</td>
+                    <td>29</td>
+                    <td>399</td>
+                    <td>200</td>
+                    <td>202</td>
+                    <td>402</td>
+                    <td>100</td>
+                    <td>700</td>
+                    <td>200</td>
+                    <td>345</td>
+                    <td>12</td>
+                    <td>800</td>
+        
+                </tr>
+                 <tr>
+                    <td>Fantador</td>
+                    <td>100</td>
+                    <td>29</td>
+                    <td>399</td>
+                    <td>200</td>
+                    <td>202</td>
+                    <td>402</td>
+                    <td>100</td>
+                    <td>700</td>
+                    <td>200</td>
+                    <td>345</td>
+                    <td>12</td>
+                    <td>800</td>
+        
+                </tr>
+                 <tr>
+                    <td>Matabicho</td>
+                    <td>100</td>
+                    <td>29</td>
+                    <td>399</td>
+                    <td>200</td>
+                    <td>202</td>
+                    <td>402</td>
+                    <td>100</td>
+                    <td>700</td>
+                    <td>200</td>
+                    <td>345</td>
+                    <td>12</td>
+                    <td>800</td>
+        
+                </tr>
+                 <tr>
+                    <td>Laranja</td>
+                    <td>100</td>
+                    <td>29</td>
+                    <td>399</td>
+                    <td>200</td>
+                    <td>202</td>
+                    <td>402</td>
+                    <td>100</td>
+                    <td>700</td>
+                    <td>200</td>
+                    <td>345</td>
+                    <td>12</td>
+                    <td>800</td>
+        
+                </tr>
+                 <tr>
+                    <td>Hulango</td>
+                    <td>100</td>
+                    <td>29</td>
+                    <td>399</td>
+                    <td>200</td>
+                    <td>202</td>
+                    <td>402</td>
+                    <td>100</td>
+                    <td>700</td>
+                    <td>200</td>
+                    <td>345</td>
+                    <td>12</td>
+                    <td>800</td>
+        
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="conteudo">
+
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum ipsam quam ullam. Consequuntur dignissimos fugiat blanditiis, quos, ut architecto cupiditate eos minima, tempora libero porro fugit minus doloremque ipsam maiores?</p>
+
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Est ea sequi necessitatibus optio cupiditate. Dolores esse doloribus perspiciatis veniam ipsam nihil ipsum unde architecto, non ducimus ullam molestiae, dignissimos voluptatibus.</p>
+
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Facere, autem? Amet eum est ipsa dignissimos vel, quam ex soluta, error, tenetur inventore deserunt quaerat facilis cum! Accusamus quaerat porro asperiores!</p>
+
+
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero quisquam asperiores mollitia sit soluta veritatis, maxime nostrum eos necessitatibus fugit, vero explicabo minus reprehenderit in esse minima ex quia iusto?</p>
+
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Explicabo ducimus soluta blanditiis exercitationem natus unde, fugiat aperiam adipisci cum laudantium beatae obcaecati, magnam, delectus consequatur dolorum nihil autem molestias rem?</p>
+
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Soluta qui repellat in iusto fugiat at, repellendus saepe ipsa cumque officia consectetur illo quasi assumenda sit voluptas voluptate corrupti iste a.</p>
+
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Praesentium, dicta suscipit? Iste voluptates harum perspiciatis mollitia a consequuntur eligendi vitae nemo, maiores magni quis voluptate culpa corrupti, recusandae itaque officia.</p>
+
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur velit quod nobis maxime voluptates omnis impedit possimus, molestiae tenetur eaque ducimus ab, eum ipsum, quasi fugit sint. Culpa, aut commodi?</p>
+
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Hic, doloremque suscipit placeat officia dolore aperiam quod dignissimos. Perferendis repudiandae dolorum assumenda repellendus! Itaque amet autem error sint vero! Nihil, culpa.</p>
+
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur velit quod nobis maxime voluptates omnis impedit possimus, molestiae tenetur eaque ducimus ab, eum ipsum, quasi fugit sint. Culpa, aut commodi?</p>
+
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Hic, doloremque suscipit placeat officia dolore aperiam quod dignissimos. Perferendis repudiandae dolorum assumenda repellendus! Itaque amet autem error sint vero! Nihil, culpa.</p>
+    </div>
+</body>
+</html>
