@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>treinado construção de tabelas</title>
+    <style>
+        body{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        table{
+            border-collapse: collapse;
+            width: 700px;
+            position: relative;
+        }
+          thead{
+           
+            background-color: #000000;
+            color: #ffffff;
+           
+           
+        }
+        td , th{
+            border: 1px solid black;
+            padding: 5px;
+        }
+        table > thead > tr > th{
+            position: sticky;
+            top: -1px;
+            background-color: #000000;
+        }
+        td.no{
+            text-align: left;
+        }
+        td{
+            text-align: center;
+        }
+        .cor{
+            background-color: antiquewhite;
+        }
+        div > table > tbody > tr:nth-child(odd){
+            background-color: aliceblue;
+        }
+       
+        
+    </style>
+</head>
+<body>
+        <h1>Construção de tabelas grandes</h1>
+
+        <div>
+            <table>
+                <colgroup>
+                    <col class="cor">
+                    <col class="bom">
+                    <col class="bom">
+                    <col class="bom">
+                    <col class="bom">
+                </colgroup>
+                <thead>
+                 <tr>
+                    <th scope="colgroup" colspan="2">ESCOLA</th>
+                    <th scope="col">ALUNOS</th>
+                    <th scope="col">PROFESSORES</th>
+                    <th scope="col">SALAS</th>
+                </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                    <th scope="rowgroup" rowspan="18">PRIMARIAIS</th>
+                    <td  class="no">Paulo Freire</td>
+                    <td>200</td>
+                    <td>550</td>
+                    <td>1000</td>
+                </tr>
+                <tr>
+                    <td class="no">Pensador do futuro</td>
+                    <td>300</td>
+                    <td>500</td>
+                    <td>1000</td>
+                </tr>
+            
+                <tr>
+            
+                    <td class="no">Manain</td>
+                    <td>350</td>
+                    <td>360</td>
+                    <td>2030</td>
+                </tr>
+            
+                <tr>
+            
+                    <td class="no">Simão Toco</td>
+                    <td>200</td>
+                    <td>500</td>
+                    <td>1000</td>
+                </tr>
+                   <tr>
+            
+                    <td class="no">Bom Deus</td>
+                    <td>200</td>
+                    <td>500</td>
+                    <td>1000</td>
+                </tr>
+                 <tr>
+                    <td class="no">Pensador do futuro</td>
+                    <td>300</td>
+                    <td>500</td>
+                    <td>1000</td>
+                </tr>
+            
+                <tr>
+            
+                    <td class="no">Manain</td>
+                    <td>350</td>
+                    <td>360</td>
+                    <td>2030</td>
+                </tr>
+            
+                <tr>
+            
+                    <td class="no">Simão Toco</td>
+                    <td>200</td>
+                    <td>500</td>
+                    <td>1000</td>
+                </tr>
+                   <tr>
+            
+                    <td class="no">Bom Deus</td>
+                    <td>200</td>
+                    <td>500</td>
+                    <td>1000</td>
+                </tr>
+                 <tr>
+                    <td class="no">Pensador do futuro</td>
+                    <td>300</td>
+                    <td>500</td>
+                    <td>1000</td>
+                </tr>
+            
+                <tr>
+            
+                    <td class="no">Manain</td>
+                    <td>350</td>
+                    <td>360</td>
+                    <td>2030</td>
+                </tr>
+            
+                <tr>
+            
+                    <td class="no">Simão Toco</td>
+                    <td>200</td>
+                    <td>500</td>
+                    <td>1000</td>
+                </tr>
+                   <tr>
+            
+                    <td class="no">Bom Deus</td>
+                    <td>200</td>
+                    <td>500</td>
+                    <td>1000</td>
+                </tr>
+                   <tr>
+            
+                    <td class="no">Bem Aventurado</td>
+                    <td>200</td>
+                    <td>500</td>
+                    <td>1000</td>
+                </tr>
+                   <tr>
+            
+                    <td class="no">Antonia Gomes</td>
+                    <td>200</td>
+                    <td>400</td>
+                    <td>900</td>
+                </tr>
+                   <tr>
+            
+                    <td class="no">Maria José</td>
+                    <td>100</td>
+                    <td>500</td>
+                    <td>300</td>
+                </tr>
+                   <tr>
+            
+                    <td class="no">Santome</td>
+                    <td>200</td>
+                    <td>400</td>
+                    <td>150</td>
+                </tr>
+                   <tr>
+            
+                    <td class="no">Futuro Aberto</td>
+                    <td>200</td>
+                    <td>500</td>
+                    <td>1000</td>
+                </tr>
+                <tr>
+                    <th scope="rowgroup" rowspan="18">SECUNDARIAIS</th>
+                    <td class="no">Mtabba Grande</td>
+                    <td>200</td>
+                    <td>500</td>
+                    <td>1000</td>
+            
+                </tr>
+                <tr>
+            
+                    <td class="no">Freire Carlos</td>
+                    <td>200</td>
+                    <td>500</td>
+                    <td>1000</td>
+                </tr>
+                 <tr>
+                    <td class="no">Pensador do futuro</td>
+                    <td>300</td>
+                    <td>500</td>
+                    <td>1000</td>
+                </tr>
+            
+                <tr>
+            
+                    <td class="no">Manain</td>
+                    <td>350</td>
+                    <td>360</td>
+                    <td>2030</td>
+                </tr>
+            
+                <tr>
+            
+                    <td class="no">Simão Toco</td>
+                    <td>200</td>
+                    <td>500</td>
+                    <td>1000</td>
+                </tr>
+                   <tr>
+            
+                    <td class="no">Bom Deus</td>
+                    <td>200</td>
+                    <td>500</td>
+                    <td>1000</td>
+                </tr>
+                 <tr>
+                    <td class="no">Pensador do futuro</td>
+                    <td>300</td>
+                    <td>500</td>
+                    <td>1000</td>
+                </tr>
+            
+                <tr>
+            
+                    <td class="no">Manain</td>
+                    <td>350</td>
+                    <td>360</td>
+                    <td>2030</td>
+                </tr>
+            
+                <tr>
+            
+                    <td class="no">Simão Toco</td>
+                    <td>200</td>
+                    <td>500</td>
+                    <td>1000</td>
+                </tr>
+                   <tr>
+            
+                    <td class="no">Bom Deus</td>
+                    <td>200</td>
+                    <td>500</td>
+                    <td>1000</td>
+                </tr>
+                   <tr>
+            
+                    <td class="no">Paulo tombe</td>
+                    <td>200</td>
+                    <td>500</td>
+                    <td>1000</td>
+                </tr>
+                <tr>
+            
+                    <td class="no">Mteus simão</td>
+                    <td>200</td>
+                    <td>500</td>
+                    <td>1000</td>
+                </tr>
+                <tr>
+            
+                    <td class="no">Norberto Decastro</td>
+                    <td>200</td>
+                    <td>500</td>
+                    <td>1000</td>
+                </tr>
+                <tr>
+            
+                    <td class="no">Kalamba dos Santos</td>
+                    <td>200</td>
+                    <td>500</td>
+                    <td>1000</td>
+                </tr>
+                <tr>
+            
+                    <td class="no">Mlanga Burro</td>
+                    <td>200</td>
+                    <td>500</td>
+                    <td>1000</td>
+                </tr>
+                <tr>
+            
+                    <td class="no">Paulo Freire</td>
+                    <td>200</td>
+                    <td>500</td>
+                    <td>1000</td>
+                </tr>
+                 <tr>
+            
+                    <td class="no">Fonte do saber</td>
+                    <td>200</td>
+                    <td>500</td>
+                    <td>1000</td>
+                </tr>
+                 <tr>
+            
+                    <td class="no">Paulo Freire</td>
+                    <td>200</td>
+                    <td>500</td>
+                    <td>1000</td>
+                </tr>
+                </tbody>
+            
+            </table>
+        </div>
+
+       
+
+</body>
+</html>
