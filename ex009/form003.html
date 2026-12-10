@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>texte de formulario</title>
+</head>
+<body>
+    <form action="cadastro.php" method="get" autocomplete="on">
+
+        <p>
+            <label for="nome">Nome</label>
+            <input type="text" name="nome" id="nome" autocomplete="username" required maxlength="15" minlength="5" placeholder="nome">
+        </p>
+        <p>
+            <label for="media">Média</label>
+            <input type="number" name="media" id="media"  autocomplete="mobile" min="0" max="10" step="0.1" placeholder="0  a 10">
+        </p>
+        <p>
+            <input type="submit" value="Verificar">
+            <input type="reset" value="Limpar">
+        </p>
+    </form>
+</body>
+</html>

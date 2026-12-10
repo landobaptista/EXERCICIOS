@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulario</title>
+</head>
+<body>
+    <h1>Texte de formulario</h1>
+
+    <form action="cadastro.php" method="post" autocomplete="on">
+
+        <p>
+            <label for="i-uso">Usuario</label>
+            <input type="text" name="usuario" id="i-uso" required minlength="5"
+            maxlength="15" placeholder="mino 8 letras" autocomplete="username">
+        </p>
+
+        <p>
+            <label for="Senha"> Senha </label>
+            <input type="password" name="senha" id="senha" required minlength="8" maxlength="15" placeholder="minimo 8 letras" autocomplete="current-password" >
+        </p>
+        <p>
+            <input type="submit" value="Carregar">
+            <input type="reset" value="Limpar">
+        </p>
+    </form>
+</body>
+</html>
