@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulario com check box e radios</title>
+</head>
+<body>
+    
+    <form action="cadastro.php" method="get">
+
+        <fieldset>
+            <legend>SEXO</legend>
+
+            <p>
+                <input type="radio" name="sexo" id="M"> <label for="M">Masculino</label> <br>
+                <input type="radio" name="sexo" id="F"> <label for="F">Femenino</label>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>MODALIDADE FAVORITAS</legend>
+            <P>
+                <input type="checkbox" name="fut" id="fut"> <label for="fut"> Futbal</label> <br>
+                <input type="checkbox" name="bas" id="bas"> <label for="bas">Basquete</label> <br>
+                <input type="checkbox" name="and" id="and"> <label for="and">Andibal</label> <br>
+                <input type="checkbox" name="ten" id="ten"> <label for="ten">Tenes</label>
+
+            </P>
+        </fieldset>
+
+                <input type="submit" value="COMFIRMAR">
+                <input type="reset" value="LIMPAR">
+    </form>
+</body>
+</html>
