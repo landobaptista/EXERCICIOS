@@ -1,3 +1,18 @@
 @charset "UTF.8";
 
 /*CONFIGURAÇÕES GERAIS*/
+
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Courier New', Courier, monospace;
+    color: #FFFF;
+}
+html , body{
+
+    width: 100vw;
+    height: 100vh;
+    background-color: #233eff;
+    background-repeat: no-repeat;
+    background-size: contain;
+}

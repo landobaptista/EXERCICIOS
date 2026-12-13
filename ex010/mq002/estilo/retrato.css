@@ -1,3 +1,9 @@
 @charset "UTF-8";
 
 /*CONFUGAÇÕES PORTRAIT (TELAS NA VERTICAL)*/
+
+body{
+  background-image: url("../imagens/cev-portrait.jpg");
+    background-position: center bottom;
+   
+}
