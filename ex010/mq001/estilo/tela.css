@@ -1,0 +1,42 @@
+@charset "UTF-8";
+
+/*ESTILO PARA TELAS*/
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+header{
+  
+    background-color: rgb(135, 135, 133);
+}
+header h1{
+
+    text-align: center;
+}
+article{
+    text-align: justify;
+    padding: 20px;
+    width: 600px;
+    margin: auto;
+}
+h1 , h2{
+
+    text-indent: 10px;
+}
+p{
+    line-height: 1.5em;
+    padding: 10px;
+}
+menu{
+    margin: auto;
+    background-color: lightgray;
+    width: 700px;
+}
+header > menu > ul > li{
+    margin-left: 70px;
+    display: inline-block;
+    list-style-type: none;
+}

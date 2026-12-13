@@ -1,0 +1,24 @@
+
+/*ESTILO PARA INPRESSORA*/
+*{
+    margin: 10px;
+}
+body{
+      font-family: 'Courier New', Courier, monospace;
+}
+menu{
+    display: none;
+}
+article#seg::after{
+
+    content: "LANDO BAPTISTA TREINANDO A CONSTRUÇÃO DE SITS";
+}
+article{
+
+    text-align: justify;  
+}
+p{
+    padding: 10px;
+    line-height: 1.5em;
+    text-indent: 20px;
+}
