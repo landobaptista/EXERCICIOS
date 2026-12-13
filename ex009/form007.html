@@ -1,0 +1,32 @@
+    <!DOCTYPE html>
+    <html lang="PT-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>terinando elemento aut input</title>
+    </head>
+    <body>
+
+        <h1>EXEMPLO DE FORMULARIO</h1>
+        <form action="cadastro.php" method="get" autocomplete="on">
+
+            <p>
+                <label for="n1"> Numero 1</label>
+                <input type="number" name="n1" id="n1" min="0" max="50" required oninput="saida.innerHTML = Number(n1.value) + Number(n2.value)">
+            </p>
+            <p>
+                <label for="n2"> Numero 2</label>
+                <input type="number" name="n2" id="n2"  min="0" max="50" required oninput="saida.innerHTML = Number(n2.value) + Number(n1.value)">
+            </p>
+            
+            <p>
+                <label for="saida">SAIDA DE</label>
+                <output name="saida" id="saida">  0</output>
+            </p>
+            <p>
+                <input type="submit" value="CONFIRMAR">
+                <input type="reset" value="LIMPAR">
+            </p>
+        </form>
+    </body>
+    </html>

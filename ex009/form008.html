@@ -1,0 +1,40 @@
+    <!DOCTYPE html>
+    <html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>formulçario do lando baptista do bem</title>
+    </head>
+    <body>
+        <h1>TEXTANDO ELEMENTO OUTINPUT</h1>
+
+            <form action="cadastro.php" method="get">
+
+                <p>
+                    <label for="nv">VULUME</label>
+                    <input type="range" name="nv" id="nv" max="50" min="0" value="5" step="5" oninput="valor.innerHTML = Number(nv.value)">
+
+                    <output name="valor" id="valor">5</output>
+                </p>
+
+                <p>
+                    <label for="idade"> IDADE</label>
+                    <input type="number" name="dade" id="dade" max="2026" min="2010" oninput="idade()">
+                </p>
+
+                <p>
+                    <label for="saida"> SUA IDADE É:</label>
+                    <output id="saida">0</output>
+
+                </p>
+                
+            </form>
+
+            <script>
+                function idade (){
+                 let atual = new Date().getFullYear()
+                 saida.innerHTML = Number(atual)  - Number(dade.value)
+                }
+            </script>
+    </body>
+    </html>
